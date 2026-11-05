@@ -1,0 +1,24 @@
+# Mój pierwszy agent — karta obserwacji
+
+
+- Narzędzie i model: Claude Opus 4.6
+
+- Moje zadanie (2–3 zdania): Zrobić aplikację z quizami z opcją tworzenia i zapisywania własnych quizów
+
+- Pierwsza wiadomość (wklejona co do znaku): Build an C# app for quizes. Functional requirments: It must be writen in C#.
+Application must have premade simple quizes but it also must have an option of allowing to make quizes. Made quizes must be saved onto the users computer in order to access them after closing app.
+The app must be made in Polish with quizes also being in Polish.
+
+- Co agent zrobił najpierw: Agent najpierw dobrał technologię którą wykorzysta do wykonania zadania
+
+- O co pytał — i co zostało zatwierdzone bez czytania: agent nie pytał, wszystko zatwierdził bez czytania
+
+- Pierwszy błąd i co agent z nim zrobił: Agent nie napotkał żadnych błędów przy pisaniu kodu
+
+- Stan po 25 minutach: działa
+
+- Skąd wiem, że aplikacja działa (co zostało sprawdzone): Quizy zostały sprawdzone, został utworzony nowy quiz
+
+- Rzeczy, które agent zrobił, a których nie rozumiem: Jakbym się głębiej przyjrzał to chyba bym zrozumiał większość kodu które agent napisał.
+
+- Jak mi się wydawało, że poszło (jedno zdanie): Poszło dobrze, minimalne błędy poza tym wszystko działa
